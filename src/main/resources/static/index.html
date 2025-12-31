@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Velocity SSTI Lab</title>
+</head>
+<body>
+
+<h2>Velocity SSTI Lab</h2>
+
+<form method="get" action="/ssti">
+    Name:
+    <input type="text" name="name" placeholder="${7*7}">
+    <br><br>
+
+    Level:
+    <select name="level">
+        <option value="0">0 - No Filter</option>
+        <option value="1">1 - Remove $</option>
+        <option value="2">2 - Remove #Set</option>
+        <option value="3">3 - Remove keywords</option>
+    </select>
+
+    <br><br>
+    <button type="submit">Render</button>
+</form>
+
+</body>
+</html>
